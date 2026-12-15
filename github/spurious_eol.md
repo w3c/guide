@@ -11,7 +11,7 @@ After
 in a PR, and possibly after using the
 [online editor](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor),
 the PR appears to modify *all the lines* of a given file.
-The change in most line is in fact only touching the end-of-line (EOL) character, changing all LFs to CRLFs.
+The change in most lines is in fact only touching the end-of-line (EOL) character, changing all LFs to CRLFs.
 
 ## What causes the bug
 
@@ -25,7 +25,7 @@ It seems that the bug appears when the following conditions are met:
 
 > [!Note]
 > This behaviour is not a "normal" GIT behaviour:
-> to reproduce it, one has to tweak the GIT configuration between the time the file is checked out and the time the file is commited!
+> to reproduce it, one has to use a very specific GIT configuration, or tweak the GIT configuration between the time the file is checked out and the time the file is committed.
 > It seems more likely that it is a GitHUb bug.
 
 
@@ -34,7 +34,7 @@ It seems that the bug appears when the following conditions are met:
 * It is possible to ask GIT or github to ignore whitespaces when showing the difference between two versions of a file:
 
   + in github, by clicking on the cog-wheel button in the 'Files changed' view of the PR,
-    and checking 'Hide whitespace' (alternatively: adds the `?w=1` parameter to the URL,
+    and checking 'Hide whitespace' (alternatively: add the `?w=1` parameter to the URL,
     [example](https://github.com/pchampin/test_eol_bug/pull/2/changes?w=1))
 
   + on the command line, using the `--ignore-all-space` option of `git diff`
