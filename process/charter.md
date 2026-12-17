@@ -77,7 +77,7 @@ Draft a charter
 : Use the [charter template](https://w3c.github.io/charter-drafts/charter-template.html) to create a public charter draft, [ideally on GitHub](https://w3c.github.io/charter-drafts/). This is where substantive discussion of the charter should take place, including issues and pull requests.
 
 Inform the Technical Strategy Team
-: When ready (e.g., after sufficient discussion among stakeholders has taken place), inform the Technical Strategy Team by [creating a new charter issue](https://github.com/w3c/strategy/issues/new?assignees=&labels=Evaluation%3A%20untriaged&template=04-Chartering.md&title=) in their [pipeline](#pipeline).  The Technical Strategy Team uses this issue to provide updates on the charter's progress through the process. Discussions of the charter's content should continue to take place in the charter's own repo.
+: When ready (e.g., after sufficient discussion among stakeholders has taken place), inform the Technical Strategy Team by [creating a new charter issue](https://github.com/w3c/strategy/issues/new?assignees=&labels=Evaluation%3A%20untriaged&template=05-Chartering.md&title=) in their [pipeline](#pipeline).  The Technical Strategy Team uses this issue to provide updates on the charter's progress through the process. Discussions of the charter's content should continue to take place in the charter's own repo.
 
 **Note**: Even prior to the initiation of charter refinement, it is common for the charter proponents and Technical Strategy Team to work together to help prepare charters for broader audiences.
 
